@@ -1,10 +1,10 @@
 # Shrinkray <img src="assets/raygun.svg" width="32" height="32" alt="Shrinkray Gun" align="center" />
 
-"Sorry, that video is too large to send." Drop it here instead.
+**"Sorry, that video is too large to send." Drop it here instead: [shrinkray.pixelabs.net](https://shrinkray.pixelabs.net/)**
 
-Shrinkray compresses videos **entirely inside your browser** — holiday clips, camera-roll videos, screen recordings, or anything else you need to share. Nothing is uploaded to any server.
+Shrinkray compresses videos **entirely inside your browser** — iPhone camera-roll clips, screen recordings, Discord videos, or anything else you need to share. Nothing is uploaded to any server.
 
-> A 232 MB, 28-second 4K screen recording → **15.1 MB in 8.3 seconds**, comfortably under a 16 MB limit.
+> Try it live at **[https://shrinkray.pixelabs.net/](https://shrinkray.pixelabs.net/)** — a 232 MB, 28-second 4K screen recording shrinks to **15.1 MB in 8.3 seconds**, comfortably under a 16 MB limit.
 
 ## 🚀 Features
 
