@@ -1,6 +1,6 @@
 # Shrinkray Terms of Use
 
-**Last updated: 6 September 2026**
+**Last updated: 7 December 2026**
 
 Hey there! Welcome to Shrinkray, a little tool we built to make videos smaller without the hassle of uploading them. By using the site at `https://shrinkray.pixelabs.net`, you're agreeing to these simple rules.
 
@@ -22,7 +22,7 @@ Please don't use Shrinkray to do anything illegal or to infringe on other people
 
 ## 5. Third-party stuff
 
-Shrinkray uses some great open-source tools, including the Mediabunny library. These have their own open-source licenses, which you can find in our repository. Any third-party links (like "Buy Me a Coffee") are governed by the terms of those specific platforms.
+Shrinkray uses some great open-source tools, including the Mediabunny library. These have their own open-source licenses, which you can find in our repository. External links are governed by the terms of those specific websites.
 
 ## 6. Get in touch
 

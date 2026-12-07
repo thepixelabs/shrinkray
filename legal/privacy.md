@@ -1,25 +1,34 @@
 # Shrinkray Privacy Notice
 
-**Last updated: 6 September 2026**
+**Last updated: 7 December 2026**
 
-Shrinkray is a super simple tool that runs entirely in your browser. Video processing happens completely locally on your device with zero cloud uploads, and we use an anonymous usage counter to celebrate compression milestones. Here's exactly how it works.
+Shrinkray runs entirely in your browser. Your videos are processed locally on your device with zero cloud uploads, and we only use a single anonymous counter to tally finished compressions. Here's exactly what happens.
 
 ## 1. Your video stays on your device
 
-When you drop a video into Shrinkray, the video itself is never uploaded to the internet. The video is squeezed down and saved entirely on your own device using tools built right into your browser. At no point do we ever see your video, any frames from it, or any details about it.
+When you drop a video into Shrinkray, it never leaves your device. Decoding, resizing, re-encoding, and saving all happen locally inside your browser using your device's built-in media encoders. We never see your video, any frames from it, or any metadata about it.
+
+Our Content Security Policy also restricts the page at the browser level so it cannot send network requests to arbitrary servers.
 
 <h2 id="anonymous-counter">2. Anonymous Compression Counter</h2>
 
-To celebrate community milestones and display the total number of videos compressed, Shrinkray uses an anonymous, privacy-friendly counter service provided by [CounterAPI](https://counterapi.dev). When a compression finishes, a single anonymous ping is sent to increment the aggregate tally. This request contains zero personal data, zero file metadata, and no video information whatsoever—it simply increments a public numeric counter hosted on [counterapi.dev](https://counterapi.dev).
+To show the total number of videos shrunk across the community, Shrinkray uses a lightweight counter service provided by [CounterAPI](https://counterapi.dev). It makes only two simple requests:
 
-## 3. GitHub Pages hosting
+- **On page load:** fetches the current aggregate number to display on the page.
+- **When a compression finishes:** sends a single request to add 1 to that public tally.
 
-The Shrinkray website is hosted on GitHub Pages (which is basically just a folder of files that GitHub serves for us). When you load the site, GitHub's servers receive standard web request info, like your IP address. This is just how the internet works, done by GitHub, not us. We don't control these logs or look at them.
+Nothing about your video or your device is attached to these requests: no video data, no filenames, no file sizes, no encoding settings, no cookies, and no user identifiers. As with any web request from your browser, CounterAPI's servers receive standard HTTP metadata (such as your IP address) to handle the request.
 
-## 4. Third-Party Links
+If you are offline or block third-party requests with a browser extension, Shrinkray still works normally on your device and simply shows the counter as offline.
 
-If you choose to support us by clicking a "Buy Me a Coffee" button or similar links, you'll be taken to a third-party payment provider. We don't process or store any of your payment information.
+## 3. No accounts, cookies, or tracking
 
-## 5. Get in touch
+Shrinkray has no accounts, no sign-ups, no ads, no cookies, and no analytics scripts.
+
+The only browser storage Shrinkray uses is a temporary `sessionStorage` value (`sr_cached_count`) that caches the latest counter number so the display doesn't flicker between page loads in the same tab. It contains no personal data and is cleared automatically when you close the tab.
+
+Like any website, the static infrastructure that serves the page receives standard HTTP request details (such as your IP address and browser user agent) to deliver files and protect against abuse. We do not collect, store, or inspect personal visitor logs.
+
+## 4. Get in touch
 
 Shrinkray is built with 💜 by [PixeLabs](https://pixelabs.net). If you have any questions or feedback, feel free to open an issue on our [GitHub repository](https://github.com/thepixelabs/shrinkray).
